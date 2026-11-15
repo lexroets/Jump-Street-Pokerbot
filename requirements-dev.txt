@@ -1,0 +1,10 @@
+eval7
+treys
+pokerkit
+pytest
+hypothesis
+pandas
+scipy
+py-spy
+line_profiler
+ruff
